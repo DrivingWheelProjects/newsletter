@@ -11,9 +11,9 @@ The Athletes Data Community Newsletter (ADCN) is a weekly update on advances in 
 ```{ojs}
 //| echo: false
 imageList = [
-  { name: "Defensive End", file: "./CombineDE.png" },
-  { name: "Offensive Tackle", file: "./CombineT.png" },
-  { name: "Offensive Guard", file: "./CombineG.png" }
+  { name: "Defensive End", file: FileAttachment("CombineDE.png").url() },
+  { name: "Offensive Tackle", file: FileAttachment("CombineT.png").url() },
+  { name: "Offensive Guard", file: FileAttachment("CombineG.png").url() }
 ]
 
 viewof selected = Inputs.select(imageList, { label: "Choose image:", format: d => d.name })

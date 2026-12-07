@@ -25,10 +25,10 @@
 <section id="big-data-bowl-exploratory-analysis" class="level3">
 <h3 class="anchored" data-anchor-id="big-data-bowl-exploratory-analysis">2027 Big Data Bowl Exploratory Analysis</h3>
 <div class="cell">
-<div class="sourceCode cell-code hidden" id="cb1" data-startfrom="12" data-source-offset="-0" style="background: #f1f3f5;"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 11;"><span id="cb1-12">imageList <span class="op" style="color: #5E5E5E;
+<div class="sourceCode cell-code hidden" id="cb1" data-startfrom="13" data-source-offset="-0" style="background: #f1f3f5;"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 12;"><span id="cb1-13">imageList <span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">=</span> [</span>
-<span id="cb1-13">  { <span class="dt" style="color: #AD0000;
+<span id="cb1-14">  { <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">name</span><span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -40,12 +40,18 @@ font-style: inherit;">,</span> <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">file</span><span class="op" style="color: #5E5E5E;
 background-color: null;
-font-style: inherit;">:</span> <span class="st" style="color: #20794D;
+font-style: inherit;">:</span> <span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;">"./CombineDE.png"</span> }<span class="op" style="color: #5E5E5E;
+font-style: inherit;">FileAttachment</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"CombineDE.png"</span>)<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">.</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">url</span>() }<span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span></span>
-<span id="cb1-14">  { <span class="dt" style="color: #AD0000;
+<span id="cb1-15">  { <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">name</span><span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -57,12 +63,18 @@ font-style: inherit;">,</span> <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">file</span><span class="op" style="color: #5E5E5E;
 background-color: null;
-font-style: inherit;">:</span> <span class="st" style="color: #20794D;
+font-style: inherit;">:</span> <span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;">"./CombineT.png"</span> }<span class="op" style="color: #5E5E5E;
+font-style: inherit;">FileAttachment</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"CombineT.png"</span>)<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">.</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">url</span>() }<span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span></span>
-<span id="cb1-15">  { <span class="dt" style="color: #AD0000;
+<span id="cb1-16">  { <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">name</span><span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -74,12 +86,18 @@ font-style: inherit;">,</span> <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">file</span><span class="op" style="color: #5E5E5E;
 background-color: null;
-font-style: inherit;">:</span> <span class="st" style="color: #20794D;
+font-style: inherit;">:</span> <span class="fu" style="color: #4758AB;
 background-color: null;
-font-style: inherit;">"./CombineG.png"</span> }</span>
-<span id="cb1-16">]</span>
-<span id="cb1-17"></span>
-<span id="cb1-18">viewof selected <span class="op" style="color: #5E5E5E;
+font-style: inherit;">FileAttachment</span>(<span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"CombineG.png"</span>)<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">.</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">url</span>() }</span>
+<span id="cb1-17">]</span>
+<span id="cb1-18"></span>
+<span id="cb1-19">viewof selected <span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">=</span> Inputs<span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -107,8 +125,8 @@ background-color: null;
 font-style: inherit;">.</span><span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">name</span> })</span>
-<span id="cb1-19"></span>
-<span id="cb1-20"><span class="fu" style="color: #4758AB;
+<span id="cb1-20"></span>
+<span id="cb1-21"><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">html</span><span class="vs" style="color: #20794D;
 background-color: null;
@@ -145,6 +163,9 @@ font-style: inherit;">" style="max-width: 100%; border-radius: 6px;" /&gt;`</spa
 </div>
 </div>
 </div>
+<ul>
+<li><strong>Relative Paths &amp; Self-Contained HTML:</strong> If you use <code>embed-resources: true</code> in your YAML header, Quarto may not automatically bundle local images referenced dynamically inside JavaScript strings [0.6.10]. To ensure local images bundle properly in standalone HTML files, load them with <code>FileAttachment("images/chart1.png").url()</code> instead of plain strings [0.6.1, 0.6.10].</li>
+</ul>
 
 
 </section>

@@ -195,15 +195,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="big-data-bowl-exploratory-analysis" class="level3">
 <h3 class="anchored" data-anchor-id="big-data-bowl-exploratory-analysis">2027 Big Data Bowl Exploratory Analysis</h3>
 <div class="cell">
-<div class="sourceCode cell-code hidden" id="cb1" data-startfrom="12" data-source-offset="-0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 11;"><span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>imageList <span class="op">=</span> [</span>
-<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>  { <span class="dt">name</span><span class="op">:</span> <span class="st">"Defensive End"</span><span class="op">,</span> <span class="dt">file</span><span class="op">:</span> <span class="st">"./CombineDE.png"</span> }<span class="op">,</span></span>
-<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>  { <span class="dt">name</span><span class="op">:</span> <span class="st">"Offensive Tackle"</span><span class="op">,</span> <span class="dt">file</span><span class="op">:</span> <span class="st">"./CombineT.png"</span> }<span class="op">,</span></span>
-<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>  { <span class="dt">name</span><span class="op">:</span> <span class="st">"Offensive Guard"</span><span class="op">,</span> <span class="dt">file</span><span class="op">:</span> <span class="st">"./CombineG.png"</span> }</span>
-<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>]</span>
-<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>viewof selected <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">select</span>(imageList<span class="op">,</span> { <span class="dt">label</span><span class="op">:</span> <span class="st">"Choose image:"</span><span class="op">,</span> <span class="dt">format</span><span class="op">:</span> d <span class="kw">=&gt;</span> d<span class="op">.</span><span class="at">name</span> })</span>
-<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a><span class="fu">html</span><span class="vs">`&lt;img src="</span><span class="sc">${</span>selected<span class="op">.</span><span class="at">file</span><span class="sc">}</span><span class="vs">" style="max-width: 100%; border-radius: 6px;" /&gt;`</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code hidden" id="cb1" data-startfrom="13" data-source-offset="-0"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 12;"><span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>imageList <span class="op">=</span> [</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>  { <span class="dt">name</span><span class="op">:</span> <span class="st">"Defensive End"</span><span class="op">,</span> <span class="dt">file</span><span class="op">:</span> <span class="fu">FileAttachment</span>(<span class="st">"CombineDE.png"</span>)<span class="op">.</span><span class="fu">url</span>() }<span class="op">,</span></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>  { <span class="dt">name</span><span class="op">:</span> <span class="st">"Offensive Tackle"</span><span class="op">,</span> <span class="dt">file</span><span class="op">:</span> <span class="fu">FileAttachment</span>(<span class="st">"CombineT.png"</span>)<span class="op">.</span><span class="fu">url</span>() }<span class="op">,</span></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>  { <span class="dt">name</span><span class="op">:</span> <span class="st">"Offensive Guard"</span><span class="op">,</span> <span class="dt">file</span><span class="op">:</span> <span class="fu">FileAttachment</span>(<span class="st">"CombineG.png"</span>)<span class="op">.</span><span class="fu">url</span>() }</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>]</span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>viewof selected <span class="op">=</span> Inputs<span class="op">.</span><span class="fu">select</span>(imageList<span class="op">,</span> { <span class="dt">label</span><span class="op">:</span> <span class="st">"Choose image:"</span><span class="op">,</span> <span class="dt">format</span><span class="op">:</span> d <span class="kw">=&gt;</span> d<span class="op">.</span><span class="at">name</span> })</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a><span class="fu">html</span><span class="vs">`&lt;img src="</span><span class="sc">${</span>selected<span class="op">.</span><span class="at">file</span><span class="sc">}</span><span class="vs">" style="max-width: 100%; border-radius: 6px;" /&gt;`</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-display">
 <div>
 <div id="ojs-cell-1-1" data-nodetype="declaration">
@@ -226,13 +226,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 </div>
+<ul>
+<li><strong>Relative Paths &amp; Self-Contained HTML:</strong> If you use <code>embed-resources: true</code> in your YAML header, Quarto may not automatically bundle local images referenced dynamically inside JavaScript strings [0.6.10]. To ensure local images bundle properly in standalone HTML files, load them with <code>FileAttachment("images/chart1.png").url()</code> instead of plain strings [0.6.1, 0.6.10].</li>
+</ul>
 
 
 </section>
 
 </main> <!-- /main -->
 <script type="ojs-module-contents">
-eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6ImltYWdlTGlzdCA9IFtcbiAgeyBuYW1lOiBcIkRlZmVuc2l2ZSBFbmRcIiwgZmlsZTogXCIuL0NvbWJpbmVERS5wbmdcIiB9LFxuICB7IG5hbWU6IFwiT2ZmZW5zaXZlIFRhY2tsZVwiLCBmaWxlOiBcIi4vQ29tYmluZVQucG5nXCIgfSxcbiAgeyBuYW1lOiBcIk9mZmVuc2l2ZSBHdWFyZFwiLCBmaWxlOiBcIi4vQ29tYmluZUcucG5nXCIgfVxuXVxuXG52aWV3b2Ygc2VsZWN0ZWQgPSBJbnB1dHMuc2VsZWN0KGltYWdlTGlzdCwgeyBsYWJlbDogXCJDaG9vc2UgaW1hZ2U6XCIsIGZvcm1hdDogZCA9PiBkLm5hbWUgfSlcblxuaHRtbGA8aW1nIHNyYz1cIiR7c2VsZWN0ZWQuZmlsZX1cIiBzdHlsZT1cIm1heC13aWR0aDogMTAwJTsgYm9yZGVyLXJhZGl1czogNnB4O1wiIC8+YFxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0UXVpZXQiLCJzb3VyY2UiOiJzaGlueUlucHV0KCdzZWxlY3RlZCcpIn1dfQ==
+eyJjb250ZW50cyI6W3sibWV0aG9kTmFtZSI6ImludGVycHJldCIsImNlbGxOYW1lIjoib2pzLWNlbGwtMSIsImlubGluZSI6ZmFsc2UsInNvdXJjZSI6ImltYWdlTGlzdCA9IFtcbiAgeyBuYW1lOiBcIkRlZmVuc2l2ZSBFbmRcIiwgZmlsZTogRmlsZUF0dGFjaG1lbnQoXCJDb21iaW5lREUucG5nXCIpLnVybCgpIH0sXG4gIHsgbmFtZTogXCJPZmZlbnNpdmUgVGFja2xlXCIsIGZpbGU6IEZpbGVBdHRhY2htZW50KFwiQ29tYmluZVQucG5nXCIpLnVybCgpIH0sXG4gIHsgbmFtZTogXCJPZmZlbnNpdmUgR3VhcmRcIiwgZmlsZTogRmlsZUF0dGFjaG1lbnQoXCJDb21iaW5lRy5wbmdcIikudXJsKCkgfVxuXVxuXG52aWV3b2Ygc2VsZWN0ZWQgPSBJbnB1dHMuc2VsZWN0KGltYWdlTGlzdCwgeyBsYWJlbDogXCJDaG9vc2UgaW1hZ2U6XCIsIGZvcm1hdDogZCA9PiBkLm5hbWUgfSlcblxuaHRtbGA8aW1nIHNyYz1cIiR7c2VsZWN0ZWQuZmlsZX1cIiBzdHlsZT1cIm1heC13aWR0aDogMTAwJTsgYm9yZGVyLXJhZGl1czogNnB4O1wiIC8+YFxuIn0seyJtZXRob2ROYW1lIjoiaW50ZXJwcmV0UXVpZXQiLCJzb3VyY2UiOiJzaGlueUlucHV0KCdzZWxlY3RlZCcpIn1dfQ==
 </script>
 <script type="module">
 if (window.location.protocol === "file:") { alert("The OJS runtime does not work with file:// URLs. Please use a web server to view this document."); }
