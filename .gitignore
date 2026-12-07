@@ -1,6 +1,6 @@
 /.quarto/
 notebooks/.env
 notebooks/.ipynb
-notebooks/2027\ BDB/nfl-big-data-bowl-2027/data/
+notebooks/bdb/data/
 notebooks/infrastructure/
 sendgrid.env
