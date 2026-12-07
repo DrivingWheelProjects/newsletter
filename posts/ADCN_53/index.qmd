@@ -11,14 +11,31 @@ The Athletes Data Community Newsletter (ADCN) is a weekly update on advances in 
 ```{ojs}
 //| echo: false
 imageList = [
-  { name: "Defensive End", file: "CombineDE.png" },
-  { name: "Offensive Tackle", file: "CombineT.png" },
-  { name: "Offensive Guard", file: "CombineG.png" }
+  { name: "Defensive End", path: "CombineDE.png" },
+  { name: "Offensive Tackle", path: "CombineT.png" },
+  { name: "Offensive Guard", path: "CombineG.png" },
+  { name: "Outside Linebacker", path: "CombineOLB.png" },
+  { name: "Wide Receiver", path: "CombineWR.png" },
+  { name: "Tight End", path: "CombineTE.png" },
+  { name: "Cornerback", path: "CombineCB.png" },
+  { name: "Strong Safety", path: "CombineSS.png" },
+  { name: "Free Safety", path: "CombineFS.png" },
+  { name: "Nose Tackle", path: "CombineNT.png" },
+  { name: "Center", path: "CombineC.png" },
+  { name: "Defensive Tackle", path: "CombineDT.png" }
 ]
 
-viewof selected = Inputs.select(imageList, { label: "Choose image:", format: d => d.name })
+viewof current = Inputs.select(imageList, {
+  label: "Select Figure:",
+  format: d => d.name
+})
 
-html`<img src="${selected.file}" style="max-width: 100%; border-radius: 6px;" />`
+html`
+  <figure>
+    <img src="${current.path}" alt="${current.name}" style="max-width: 100%;" />
+    <figcaption>${current.name}</figcaption>
+  </figure>
+`
 ```
 
 * **Relative Paths & Self-Contained HTML:** If you use `embed-resources: true` in your YAML header, Quarto may not automatically bundle local images referenced dynamically inside JavaScript strings [0.6.10]. To ensure local images bundle properly in standalone HTML files, load them with `FileAttachment("images/chart1.png").url()` instead of plain strings [0.6.1, 0.6.10].
