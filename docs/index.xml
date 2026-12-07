@@ -40,15 +40,9 @@ font-style: inherit;">,</span> <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">file</span><span class="op" style="color: #5E5E5E;
 background-color: null;
-font-style: inherit;">:</span> <span class="fu" style="color: #4758AB;
+font-style: inherit;">:</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">FileAttachment</span>(<span class="st" style="color: #20794D;
-background-color: null;
-font-style: inherit;">"CombineDE.png"</span>)<span class="op" style="color: #5E5E5E;
-background-color: null;
-font-style: inherit;">.</span><span class="fu" style="color: #4758AB;
-background-color: null;
-font-style: inherit;">url</span>() }<span class="op" style="color: #5E5E5E;
+font-style: inherit;">"CombineDE.png"</span> }<span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span></span>
 <span id="cb1-15">  { <span class="dt" style="color: #AD0000;
@@ -63,15 +57,9 @@ font-style: inherit;">,</span> <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">file</span><span class="op" style="color: #5E5E5E;
 background-color: null;
-font-style: inherit;">:</span> <span class="fu" style="color: #4758AB;
+font-style: inherit;">:</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">FileAttachment</span>(<span class="st" style="color: #20794D;
-background-color: null;
-font-style: inherit;">"CombineT.png"</span>)<span class="op" style="color: #5E5E5E;
-background-color: null;
-font-style: inherit;">.</span><span class="fu" style="color: #4758AB;
-background-color: null;
-font-style: inherit;">url</span>() }<span class="op" style="color: #5E5E5E;
+font-style: inherit;">"CombineT.png"</span> }<span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span></span>
 <span id="cb1-16">  { <span class="dt" style="color: #AD0000;
@@ -86,15 +74,9 @@ font-style: inherit;">,</span> <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">file</span><span class="op" style="color: #5E5E5E;
 background-color: null;
-font-style: inherit;">:</span> <span class="fu" style="color: #4758AB;
+font-style: inherit;">:</span> <span class="st" style="color: #20794D;
 background-color: null;
-font-style: inherit;">FileAttachment</span>(<span class="st" style="color: #20794D;
-background-color: null;
-font-style: inherit;">"CombineG.png"</span>)<span class="op" style="color: #5E5E5E;
-background-color: null;
-font-style: inherit;">.</span><span class="fu" style="color: #4758AB;
-background-color: null;
-font-style: inherit;">url</span>() }</span>
+font-style: inherit;">"CombineG.png"</span> }</span>
 <span id="cb1-17">]</span>
 <span id="cb1-18"></span>
 <span id="cb1-19">viewof selected <span class="op" style="color: #5E5E5E;
