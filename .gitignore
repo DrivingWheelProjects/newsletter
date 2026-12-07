@@ -1,4 +1,5 @@
 /.quarto/
 /notebooks/.env
 /notebooks/.ipynb
+/notebooks/2027\ BDB/data/
 sendgrid.env

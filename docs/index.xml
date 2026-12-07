@@ -10,11 +10,11 @@
 <atom:link href="https://newsletter.bradstenger.com/index.xml" rel="self" type="application/rss+xml"/>
 <description>ADCN - Athletes Data Community Newsletter</description>
 <generator>quarto-1.7.24</generator>
-<lastBuildDate>Sun, 29 Nov 2026 05:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 05:00:00 GMT</lastBuildDate>
 <item>
-  <title>ADCN: Pre-College Athletes, Prof Whitesides, News</title>
+  <title>ADCN: Jerk Analysis, TK, News</title>
   <dc:creator>Brad Stenger</dc:creator>
-  <link>https://newsletter.bradstenger.com/posts/ADCN_52/</link>
+  <link>https://newsletter.bradstenger.com/posts/ADCN_53/</link>
   <description><![CDATA[ 
 
 
@@ -22,63 +22,136 @@
 
 
 <p>The Athletes Data Community Newsletter (ADCN) is a weekly update on advances in sports-related data collection, management, and reporting. Brad Stenger produces the ADCN. He is a PhD student at the University of Vermont and researches athletes’ data sharing and privacy.</p>
-<section id="youth-sports-data-environment" class="level3">
-<h3 class="anchored" data-anchor-id="youth-sports-data-environment">Youth Sports Data Environment</h3>
-<p>The State of California has started an investigation into private equity investments in youth sports. An <a href="https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation">article</a> by <em>The Guardian</em> cites the statistic, “60% of California parents said they were struggling to afford the cost of youth sports.”</p>
-<p>The most recent figures from the National Federation of State High School Associations (NFSHSA) <a href="https://nfhs.org/stories/led-by-girls-flag-football-and-girls-wrestling-high-school-sports-participation-increases-for-fifth-consecutive-year">report</a> 8 million children playing competitive high school sports in the US. <a href="https://www.reddit.com/r/youthsoccer/comments/1vxyrpb/new_york_magazine_the_paytoplay_childhood_private/">An article</a> on the <em>New York Magazine</em> website reports 5 million children playing travel team sports and quotes John Van Benschoten, a former MLB pitcher and a travel baseball coach in Tennessee: “You are professionalizing your kid early. You are exposing them to everything professionals have to deal with—I’m talking injury, time, schedule, everything.”</p>
-<p>The professionalization includes health and performance data. The latest high-profile recruitment platform for pre-college athletes is Scorability, “a database where college coaches can see everything there is to know about an athlete—from game tape and stats to transcripts and personality traits—and connect with them, all for free,” <a href="https://www.usatoday.com/story/sports/ncaaf/2026/11/05/college-sports-recruiting-app-scorability-advantage/92592914007/">according to</a> <em>USA Today Sports</em>. Other video- and stats-based college recruiting platforms and services: NCSA from IMG, Rule 42, YD3, CaptainU, FieldLevel, SportsRecruits, ProductiveRecruit, and Recruiting Arena.</p>
-<p>The dictum applies: <a href="https://www.lrb.co.uk/the-paper/v39/n16/john-lanchester/you-are-the-product">if the product is free, you are the product</a>. The dictum might not mean the awful things that it used to. New <a href="https://msutoday.msu.edu/news/2026/11/teen-social-media-research-blind-spot">research</a> from Michigan State highlights the need for adolescents to pursue unsupervised play and informal social activity. Technology need not be a self-esteem reducer if it offers opportunities for connecting and socializing with peers.</p>
-<p>The <a href="https://www.reddit.com/r/youthsoccer/comments/1vxyrpb/new_york_magazine_the_paytoplay_childhood_private/">article</a> in <em>New York</em> by Caitlin Moscatello from August also quotes a Boston Children’s Hospital sports psychologist, Taryn Brandt, who said that injuries take a toll on young athletes. “There’s a lot of anxiety about this happening again, fear of not being able to get back to where they were, fear of falling behind.”</p>
-<p>There is August 2026 <a href="https://www.ovid.com/jnls/cjsportsmed/abstract/10.1097/jsm.0000000000001501~independent-predictors-of-mental-health-and-quality-of-life">published research</a> from the University of Wisconsin on young athletes’ injuries and anxiety in the <em>Clinical Journal of Sports Medicine</em>. The study found that injured elite youth soccer athletes exhibit significantly worse mental health and quality of life compared to uninjured teammates. Effects persisted after return to play, again compared to uninjured teammates.</p>
-<p>Another <a href="IndependentFactorsQoL.pdf">recent study</a> by this group in collaboration with ECNL youth soccer federation looked into other factors contributing to young athletes’ sports-related well-being. “Among youth soccer athletes, greater age, female sex, previous injury, and less sleep were independent predictors of anxiety and depression, whereas greater age, previous injury, less sleep, and higher AI predicted lower QOL.” Sleep, it should be noted, is the strongest modifiable factor for young athletes.</p>
-<p>Datalys Center, the organization that oversees NCAA injury surveillance, has two high school injury surveillance products, NATION (occurrences, treatments, outcomes) and RIO (outcomes, referenced by NFSHSA, <a href="Knee surg  sports traumatol  arthrosc - 2026 - Bajaj - The association between body mass index  age and severity of.pdf">example research paper</a>). These data sources rely on inputs from high school sports training staffs. The U.S. Consumer Product Safety Commission operates the National Electronic Injury Surveillance System (NEISS), which is a stratified probability sample of US hospital data (from emergency departments for sports injuries, <a href="https://journals.sagepub.com/doi/10.1177/23259671261481596">example research paper</a>).</p>
-<p>Sports scientist, Joe Eisenmann, <a href="https://joeeisenmann.substack.com/p/risk-factors-for-adolescent-pitching">recently reviewed</a> the academic literature adolescent baseball pitchers’ elbow and shoulder injuries. The most consistent risk factors are fatigue, workload, and velocity, but other significant factors like pitch type and body size are not as conclusive. Maturation and individual physical development are important contributors to what young athletes can and should undertake, but they are difficult to pin down on any level of scale.</p>
-<p>Joint US and European <a href="https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1966293/full">work</a> recommends updates to many methods for youth sports injury surveillance. The authors acknowledge the intensive training environments that come from the single-sport specialization, which lies at the heart of private, corporatized youth sports. They seek to mitigate the overuse injuries and the premature burnout that affect athletes. They also identify the need for effective translation. AI injury surveillance models’ risks for adult (mostly male, not youth) cohorts and how to best incorporate developmental physiology is a major challenge.</p>
-<p><img src="https://newsletter.bradstenger.com/posts/ADCN_52/FourPillarFramework.png" class="img-fluid"></p>
-<p>The solution they propose relies on wide use of young athletes’ training load, biomechanics, recovery data. Their four-pillar framework is outlined above. The reporting requirements are far more extensive than counts coming from athletic trainers and emergency rooms. The data sharing and privacy requirements are also substantial.</p>
-<p>Maturation and bio banding have been the go-to leveler for young athletes who develop at different rates and who want to play competitive sports. Relative age effects are real, where youth athletes born earlier in the year have significantly longer physical development windows when compared to late-year birthdays. Also, growth, by itself, can be a stressor that contributes to young athletes’ injuries.</p>
-<p>Some points to make here. There are equations for normalizing physical development based on age and size, and <a href="https://www.jsams.org/article/S1440-2440(26)00639-0/fulltext">different equations apply to specific contexts</a>. Substantial work is required to <a href="https://onlinelibrary.wiley.com/doi/10.1002/ejsc.70289">normalize standard athlete measures</a> (like counter-movement jumps) to link maturation and growth-related injury. Also, relative age effects may be <a href="https://doi.org/10.3389/fspor.2026.1926690">less of a factor</a> than in the past. And <a href="https://theecnl.com/news/2026/3/11/general-ecnl-center-for-athlete-health-and-performance-announces-new-research-that-specialization-does-not-increase-risks-of-injury-in-female-youth-soccer-players.aspx">new ECNL research</a> shows specialization does not increase injury risks among female youth soccer players.</p>
-<p>Borussia Dortmund has one of the elite soccer development academies, and it uses bio banding. A <a href="https://www.skysports.com/football/news/13524720/borussia-dortmund-academy-chief-paul-schaffran-explains-how-bio-banding-and-a-strategy-shift-has-transformed-bvb">report</a> by UK <em>Sky Sports</em> explained how they use it selectively within an operating plan that prioritizes development over match wins. Academy director Paul Schaffran said, “This year is the first year that we have a standard distribution of players—15 percent early developers, 70 percent in the normal range and 15 percent late developers.”</p>
-<p>The summary objective should be to recognize that better health and better development go together in youth athletes. Two things seem to be necessary to get there: improved youth injury surveillance and youth sports culture that chooses development over wins. Gains should be obvious as things improve. More kids in sports. Fewer injuries. Better outcomes for the youth elite 1%. Nothing says that a hopeful situation like this cannot coexist with a private, for-profit youth sports money machine.</p>
-</section>
-<section id="george-whitesides" class="level3">
-<h3 class="anchored" data-anchor-id="george-whitesides">George Whitesides</h3>
-<p>The esteemed Harvard chemistry professor George Whitesides recently passed away. He and his students are responsible for many of the advances in material science, where physical and chemical properties enable biological sensing and data collection. The obituaries at <em>Nature</em> (<a href="https://www.nature.com/articles/d41586-026-03808-3">link</a>) and Harvard (<a href="https://wyss.harvard.edu/news/remembering-george-whitesides-a-scientific-luminary-who-knew-no-bounds/">link</a>) provide compelling stories of his many incredible advances.</p>
-<p>I got a chance to say hello to Professor Whitesides during an American Chemical Society conference years ago. He was the idol that you want to meet. Downright friendly, as I remember. Earlier in my career I had worked at <em>MIT Technology Review</em> magazine, where it was standard practice to keep an eye out for work from his lab. It was always impactful, and often, surprising in terms of the creativity on display. His breakthroughs in self-assembled materials, in lab-on-a-chip, microfluidics, paper-based diagnostics, soft robotics, and wearable electronics established new frontiers that his students would then fill with important work.</p>
-</section>
-<section id="news" class="level3">
-<h3 class="anchored" data-anchor-id="news">News</h3>
-<p><a href="https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2756629?utm_source=chatgpt.com#d1e739">Elite Strength and Conditioning Coaches as First-Line Users of Sports-Science Technology: Dashboard Workarounds in Time-Constrained Decision-Making</a> in <em>International Journal of Human-Computer Interaction</em> journal by Harold Joseph et al.&nbsp;on November 11, 2026</p>
-<p><a href="https://www.espn.com/nhl/story/_/id/50576360/nhl-2026-27-goalies-mystery-movement-butterfly-tracking-technology">A mystery no more? How movement tracking could shed new light on NHL goaltenders</a> in <em>ESPN.com</em> by Ryan S. Clark on November 24, 2026</p>
-<p><a href="https://www.youtube.com/watch?v=g8HbE1JXPQk">Why You Fall Apart Late in Races (And How to Train It)</a> in <em>YouTube</em> by Steve Magness on November 24, 2026</p>
-<p><a href="https://bsky.app/profile/aaronclauset.bsky.social/post/3n2jjclm7jk2i">I want to see major research universities host frontier-level local models on their own supercomputer hardware, and provide API keys to their faculty, staff, and students for research, classes, and admin work.</a> in <em>Bluesky</em> by Aaron Clauset on November 17, 2026</p>
-<p><a href="https://bsky.app/profile/philipcball.bsky.social/post/3n2xwwkaxak2e">Anyone who tells you AI will “solve” biology (let alone “all disease’) is telling you they don’t understand biology.</a> in <em>Bluesky</em> by Philip Ball on November 23, 2026</p>
-<p><a href="https://bsky.app/profile/meredithmeredith.bsky.social/post/3n2qe4p7qwc2a">AI agents in the OS, capturing sensitive data from apps like Signal, present an existential threat to privacy. Sadly, OS vendors are integrating agents recklessly</a> in <em>Bluesky</em> by Meredith Whittaker on November 20, 2026</p>
-<p><a href="https://www.nfl.com/news/nfl-healthtech-challenge-winner-guardian-softshox-chinstrap">NFL Announces Winner of HealthTECH Challenge for Innovative Chinstrap Design</a> at <em>NFL.com</em> on November 17, 2026</p>
-<p><a href="https://thenationaldesk.com/news/spotlight-on-america/college-sports-debate-grows-as-tennessee-players-propose-bargaining-model">College sports debate grows as Tennessee players propose bargaining model</a> in <em>The National News Desk</em> by Thomas Holt, Dave Holmes, Alex Brauer on November 23, 2026</p>
-<p><a href="https://athletics.middlebury.edu/news/2026/11/16/general-middlebury-honors-erin-and-pam-quinn-with-athletic-endowments.aspx">Middlebury Honors Erin and Pam Quinn with Athletic Endowments</a> in <em>Middlebury Athletics News</em> on November 16, 2026</p>
-<p><a href="https://www.star-telegram.com/entertainment/article318218774.html">This New Wearable Sleep Patch Helped Participants Reach REM Sleep 43 Minutes Faster, Study Says</a> in <em>Fort Worth Star-Telegram</em>, <em>TrendHunter</em> by Samantha Agate on November 28, 2026</p>
-<p><a href="https://ncaaorg.s3.amazonaws.com/research/snap/2026RES_SNAP-OctFullReport.pdf">NCAA Student-Athlete Needs, Aspirations and Perspectives (SNAP) Study, October 2026 Survey Results</a> in <em>NCAA Research</em> by Lydia Bell on November 25, 2026</p>
-<p><a href="https://ncaaorg.s3.amazonaws.com/research/snap/2026RES_SNAP-OctExecSummary.pdf">NCAA SNAP (Student-Athlete Needs, Aspirations and Perspectives) Study October 2026 Survey, Executive Summary</a> in <em>NCAA Research</em> by Lydia Bell on November 25, 2026</p>
-<p><a href="https://www.theringer.com/2026/11/25/mlb/mlb-has-a-plan-to-prop-up-batting-average-outfield-positioning-experiment-afl">MLB Has a Plan to Prop Up Batting Averages</a> in <em>The Ringer</em> by Ben Lindbergh on November 25, 2026</p>
-<p><a href="https://www.sciencedirect.com/science/article/pii/S2772696726000281?via%3Dihub">Beyond incidence: Injury epidemiology, concussion events and contextual risk in Men’s FIFA World Cup football – A systematic review</a> in <em>Journal of Science and Medicine in Sport Plus</em> by Oualid Elfoukahi et al.&nbsp;on November 18, 2026</p>
-<p><a href="https://sports.yahoo.com/mlb/articles/washington-nationals-very-willing-chances-170500652.html">The Washington Nationals are very willing to take chances on pitchers with injury risk</a> in Yahoo Sports, <em>SB Nation</em> by Sam Sallick on November 27, 2026</p>
-<p><a href="https://www.jsams.org/article/S1440-2440(26)00653-5/fulltext">Menstrual cycle-related symptoms and endurance running performance: Perceptual and physiological responses in trained female runners</a> in <em>Journal of Science and Medicine in Sport</em> by Rhiannon Snipe et al.&nbsp;on November 12, 2026</p>
-<p><a href="https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.1996358/full">Menstrual cycle time-point variations in performance, physiological, perceptual, and neuromuscular outcomes in physically active females: a within-subject repeated-measures study</a> in <em>Frontiers in Sports and Active Living</em> journal by Farjana Akter Boby and Mehdi Ben Brahim on November 25, 2026</p>
-<p><a href="https://www.zmescience.com/science/news-science/exhausted-after-training-but-cant-sleep/">Exhausted After Training Hard but Unable to Sleep? Too Much Dopamine in the Brain May Explain Why</a> in <em>ZME Science</em> by Tibi Puiu on November 25, 2026</p>
-<p><a href="https://bsky.app/profile/robarthur.bsky.social/post/3n35hyfe3yk2c">I finally did some sabermetrics again. Using publicly available MLB game clips, I extracted biomechanical data and found a way to predict pitcher velocity better than the pre-existing metrics (which have scary names like “lead knee flexion”).</a> in <em>Bluesky</em> by Rob Arthur on November 25, 2026</p>
-<p><a href="https://www.nbabigboard.com/p/brad-underwood-takes-aim-at-recruiting">Brad Underwood Takes Aim at Recruiting Rankings: An Inside Look at Why Scouts Get It Right and Wrong</a> in <em>NBA Big Board</em> newsletter by Rafael Barlowe on November 24, 2026</p>
-<p><a href="https://www.thetransmitter.org/dopamine/new-pathway-helps-brain-clock-foods-nutritional-content/">New pathway helps brain clock food’s nutritional content</a> in <em>The Transmitter</em> magazine by Sarah Thau on November 24, 2026</p>
-<p><a href="https://www.businessinsider.com/stanford-doctor-how-ultramarathoners-push-through-pain-2026-11">A Stanford sports medicine doctor who treats ultramarathon runners shares 5 things she’s learned about pushing through pain</a> in <em>Business Insider</em> by Jessica Orwig on November 24, 2026</p>
-<p><a href="https://bsky.app/profile/seehafer.bsky.social/post/3n2zdofslx22h">I would appreciate any/all spreading of the word of The Injury Report. I think it is one of the most thorough injury documents on the internet.</a> in <em>Bluesky</em> by Lucas Seehafer on November 23, 2026</p>
-<p><a href="https://www.theupside.us/p/upside-analysis-why-more-professional">Upside Analysis: Why More Professional Sports Teams Are Considering Building Their Own Athlete Management Systems</a> in <em>The Upside Newsletter</em> by Julien Blin on November 24, 2026</p>
+<section id="big-data-bowl-exploratory-analysis" class="level3">
+<h3 class="anchored" data-anchor-id="big-data-bowl-exploratory-analysis">2027 Big Data Bowl Exploratory Analysis</h3>
+<div class="cell">
+<div class="sourceCode cell-code hidden" id="cb1" data-startfrom="12" data-source-offset="-0" style="background: #f1f3f5;"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 11;"><span id="cb1-12">imageList <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> [</span>
+<span id="cb1-13">  { <span class="dt" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">name</span><span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">:</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Defensive End"</span><span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">,</span> <span class="dt" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">file</span><span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">:</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"CombineD.png"</span> }<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">,</span></span>
+<span id="cb1-14">  { <span class="dt" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">name</span><span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">:</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Offensive Tackle"</span><span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">,</span> <span class="dt" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">file</span><span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">:</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"CombineT.png"</span> }<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">,</span></span>
+<span id="cb1-15">  { <span class="dt" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">name</span><span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">:</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Offensive Guard"</span><span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">,</span> <span class="dt" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">file</span><span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">:</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"CombineG.png"</span> }</span>
+<span id="cb1-16">]</span>
+<span id="cb1-17"></span>
+<span id="cb1-18">viewof selected <span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">=</span> Inputs<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">.</span><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">select</span>(imageList<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">,</span> { <span class="dt" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">label</span><span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">:</span> <span class="st" style="color: #20794D;
+background-color: null;
+font-style: inherit;">"Choose image:"</span><span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">,</span> <span class="dt" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">format</span><span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">:</span> d <span class="kw" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">=&gt;</span> d<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">.</span><span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">name</span> })</span>
+<span id="cb1-19"></span>
+<span id="cb1-20"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">html</span><span class="vs" style="color: #20794D;
+background-color: null;
+font-style: inherit;">`&lt;img src="</span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">${</span>selected<span class="op" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">.</span><span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">file</span><span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">}</span><span class="vs" style="color: #20794D;
+background-color: null;
+font-style: inherit;">" style="max-width: 100%; border-radius: 6px;" /&gt;`</span></span></code></pre></div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-1-1" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-1-2" data-nodetype="declaration">
+
+</div>
+</div>
+</div>
+<div class="cell-output cell-output-display">
+<div>
+<div id="ojs-cell-1-3" data-nodetype="expression">
+
+</div>
+</div>
+</div>
+</div>
 
 
 </section>
 
  ]]></description>
-  <guid>https://newsletter.bradstenger.com/posts/ADCN_52/</guid>
-  <pubDate>Sun, 29 Nov 2026 05:00:00 GMT</pubDate>
+  <guid>https://newsletter.bradstenger.com/posts/ADCN_53/</guid>
+  <pubDate>Sun, 06 Dec 2026 05:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

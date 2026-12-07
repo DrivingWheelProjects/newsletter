@@ -1,0 +1,22 @@
+---
+title: "ADCN: Jerk Analysis, TK, News"
+author: "Brad Stenger"
+date: "2026-12-06"
+---
+The Athletes Data Community Newsletter (ADCN) is a weekly update on advances in sports-related data collection, management, and reporting. Brad Stenger produces the ADCN. He is a PhD student at the University of Vermont and researches athletes’ data sharing and privacy.
+
+### 2027 Big Data Bowl Exploratory Analysis
+
+```{ojs}
+//| echo: false
+imageList = [
+  { name: "Defensive End", file: "CombineD.png" },
+  { name: "Offensive Tackle", file: "CombineT.png" },
+  { name: "Offensive Guard", file: "CombineG.png" }
+]
+
+viewof selected = Inputs.select(imageList, { label: "Choose image:", format: d => d.name })
+
+html`<img src="${selected.file}" style="max-width: 100%; border-radius: 6px;" />`
+```
+
