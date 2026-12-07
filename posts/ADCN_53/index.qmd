@@ -8,6 +8,16 @@ The Athletes Data Community Newsletter (ADCN) is a weekly update on advances in 
 
 ### 2027 Big Data Bowl Exploratory Analysis
 
+:::: {.columns}
+::: {.column width="50%"}
+![](DrillsLegend.png)
+:::
+
+::: {.column width="50%"}
+![](ConferencesLegend.png)
+:::
+::::
+
 ```{ojs}
 //| echo: false
 imageList = [
