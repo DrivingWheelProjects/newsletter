@@ -2,6 +2,7 @@
 title: "ADCN: Jerk Analysis, TK, News"
 author: "Brad Stenger"
 date: "2026-12-06"
+embed-resources: false
 ---
 The Athletes Data Community Newsletter (ADCN) is a weekly update on advances in sports-related data collection, management, and reporting. Brad Stenger produces the ADCN. He is a PhD student at the University of Vermont and researches athletes’ data sharing and privacy.
 
@@ -10,9 +11,9 @@ The Athletes Data Community Newsletter (ADCN) is a weekly update on advances in 
 ```{ojs}
 //| echo: false
 imageList = [
-  { name: "Defensive End", file: "CombineD.png" },
-  { name: "Offensive Tackle", file: "CombineT.png" },
-  { name: "Offensive Guard", file: "CombineG.png" }
+  { name: "Defensive End", file: "./CombineDE.png" },
+  { name: "Offensive Tackle", file: "./CombineT.png" },
+  { name: "Offensive Guard", file: "./CombineG.png" }
 ]
 
 viewof selected = Inputs.select(imageList, { label: "Choose image:", format: d => d.name })
@@ -20,3 +21,4 @@ viewof selected = Inputs.select(imageList, { label: "Choose image:", format: d =
 html`<img src="${selected.file}" style="max-width: 100%; border-radius: 6px;" />`
 ```
 
+* **Relative Paths & Self-Contained HTML:** If you use `embed-resources: true` in your YAML header, Quarto may not automatically bundle local images referenced dynamically inside JavaScript strings [0.6.10]. To ensure local images bundle properly in standalone HTML files, load them with `FileAttachment("images/chart1.png").url()` instead of plain strings [0.6.1, 0.6.10].
