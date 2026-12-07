@@ -10,11 +10,11 @@ The Athletes Data Community Newsletter (ADCN) is a weekly update on advances in 
 
 :::: {.columns}
 ::: {.column width="50%"}
-![](DrillsLegend.png)
+![](DrillsLegend.png){height=160}
 :::
 
 ::: {.column width="50%"}
-![](ConferencesLegend.png)
+![](ConferencesLegend.png){height=160}
 :::
 ::::
 
