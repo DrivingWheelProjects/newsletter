@@ -1,5 +1,5 @@
 ---
-title: "ADCN: Jerk Analysis, TK, News"
+title: "ADCN: Jerk Analysis, Athletes' Data Explained, News"
 author: "Brad Stenger"
 date: "2026-12-06"
 embed-resources: false
@@ -8,13 +8,26 @@ The Athletes Data Community Newsletter (ADCN) is a weekly update on advances in 
 
 ### 2027 Big Data Bowl Exploratory Analysis
 
+The [NFL Big Data Bowl](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027) is the common standard for shared athletes' data. College courses feature the data for class projects, using the data for some targeted learning or [making a BDB submission the assignment](https://saberpowers.com/teaching/smgt434/syllabus/latest.pdf). Students in the *ME/BME 3990 - Sports Engineering* at the University of Vermont have a term project with 2027 BDB data. This is an exploratory analysis of BDB athlete tracking data that I hope will help.
+
+The stated goal of this year's competition is "to better understand how player movement during Combine drills translates to performance on the field during the NFL regular season." The NFL provides tracking data from draftable players who participated in the NFL combine in 2023, 2024, or 2025. There is also NFL regular-season game tracking data for these athletes. My exploratory analysis tries to surface useful insights from the combine tracking data that can then serve as prediction hypotheses that can then be assessed with the game tracking data.
+
+Jerk is the rate of change of acceleration and it will be my starting point. University of California-Davis researcher, Keith Baar,[ points to jerk](https://humanperformancealliance.org/playbook/how-to-improve-our-tendon-health-with-training/) as major factor affecting strain in soft tissues leading to injury. High jerk events typically involve change of direction. A tennis swing goes back and without stopping reverses direction, goes forward and hits the ball. The "false step" used by basketball players to initiate an offensive move to explode past their defender has been observed as [a contributor to Achilles tendon injury](https://www.usatoday.com/story/sports/nba/2025/11/07/achilles-tendon-injuries-nba-causes-theories-prevention/87126031007/).
+
+![](TendonStrain.png){width=640}
+
+Lucky for me and this analysis, a directionless number for instantaneous acceleration is included. The difference from one frame to the next in acceration is *jerk*. I could go back to the position data to make jerk a vector and give it an X-Y direction, but I have not yet followed through on that. Also, the number in the data set reflects the football player's entire body accelerating, which is a composite of all of the accelerating limbs where each moves through X-Y space on its own time and velocity. (Velocity, from the same physics as jerk, is the rate of change of X-Y position. Acceleration is the rate of change of velocity.) 
+
+I will try to show as much of the data in one place as I can, and to do it in a way that helps facilitate useful comparisons. At the start, most insights suggest better visualization details that reduce confusion, or questions about related data that fit in and can add something. Eventually the pictures will make sense as a story, and that story gets more interesting as things start making sense. I'll step through what I have so far. 
+
+
 :::: {.columns}
-::: {.column width="50%"}
-![](DrillsLegend.png){height=160}
+::: {.column width="25%"}
+![](DrillsLegend.png){height=240}
 :::
 
-::: {.column width="50%"}
-![](ConferencesLegend.png){height=160}
+::: {.column width="75%"}
+![](ConferencesLegend.png){height=240}
 :::
 ::::
 
@@ -48,4 +61,103 @@ html`
 `
 ```
 
-* **Relative Paths & Self-Contained HTML:** If you use `embed-resources: true` in your YAML header, Quarto may not automatically bundle local images referenced dynamically inside JavaScript strings [0.6.10]. To ensure local images bundle properly in standalone HTML files, load them with `FileAttachment("images/chart1.png").url()` instead of plain strings [0.6.1, 0.6.10].
+Starting at the top, two legends provide color keys that reference important differences that I wanted to show in the jerk data. The Drills legend colors refer to the different combine drills that were player tracked. Differentiating the drills by color makes it possible to compare jerk numbers for one athlete, and for the group of athletes based on these different drills.
+
+I put the Conferences legend in because I was curious if there were noticeable differences between power conference and small conference football. There might be more sophisticated ways to show the effect of elite/good coaching but this a start in that direction.
+
+The color legends were not the first design improvement for this exploratory visualization. The starting point was to show jerk at each data frame value for every combine player. Each of those values is a super-thin line (actually a super-thin bar, this is a bar chart). The human eye is exceptionally good at absorbing and distinguishing enormous amounts of visual information, as long as the information has enough organization to avoid being chaotic.
+
+One important step to organize the jerk data was to convert the raw calculated values (a~1~ - a~0~) into percentile values, something that confines the range to 100. There is no benefit to differentiate between 99%ile values and 99.9%ile.  My preference is to not lose any information, but at some level, there is a limit to what defines a meaningful difference. 
+
+After percentiles and drill colors, the other crucial change was to shift those percentile values by -50% in order to reflect the positive and negative magnitudes of each jerk value. Without that shift it would be difficult to interpret the oscillation that is going on. But that the extreme values oscillating make it difficult to assess jerk values closer to mean. I put a 10-bin histogram and it provides some sense of the distribution for each player's jerk.
+
+I added a couple of numbers to the graph. The black horizontal line near the top has a numerical value that comes from BDB data. It is the NFL's Next Generation Stats score for athleticism. Better athletes have higher numbers.  I worked on projects earlier in my career on the original SPARQ (Speed, Power, Agility, Reaction, Quickness) scores invented by a Nike executive named Rudy Chapa. Models to differentiate elite athletes from merely great athletes now go far beyond the eye test but. They differ in subtle ways according to a team's world view, but they have [their roots](https://not-in-scope.github.io/nfl-sparq/) in SPARQ.
+
+There is also a number following each player's name at the bottom of the chart. These reflect the NFL draft position for a player. Players that were not selected but who have played in the NFL and are in the BDB data set. These undrafted players started out as unrestricted free agents and I have assigned the value to zero (O). The draft pick number is a good barometer for a players' expected future impact.
+
+What does all of this mean? When you work back from a high NGS Athlete score to the jerk values shown below it, the two should make some sense together. Explosiveness, quickness, and agility should go hand in hand with higher jerk magnitudes and a high athleticism score. But the sub-elite athletes who are the best football players (Will Anderson, Puka Nakua) show a close to normal distribution with dramatic (but infrequent) spikes in jerk, like the explosiveness, quickness, and agility are more of a developed skill than God-given attribute.
+
+At a certain base level, an athlete's biomechanics and their performance are tied. [Marcus Elliott](https://www.youtube.com/watch?v=nsrN8FqM5Jk), the esteemed sports scientist and researcher who founded P3, told me that he doesn't watch sports very often. His in-depth understanding of training and biomechanics meant that he could see competitive outcomes early in a match, just by watching athletes move. The 2027 Big Data Bowl, as described, is the same analysis over a longer time horizon. Getting a quality long-term understanding starts with observing the movement data that is in hand.  
+
+The Jupyter notebook with the code for the visualization: [https://github.com/DrivingWheelProjects/newsletter/tree/main/notebooks/bdb](https://github.com/DrivingWheelProjects/newsletter/tree/main/notebooks/bdb).
+
+### Explaining Athletes' Data
+
+I was introduced to the Sports Engineering class when I was invited to guest lecture a class on data and privacy before Thanksgiving. Privacy is an important aspect of athletes' data but there are factors that lead up privacy implementation, and there are more factors that arise after privacy is in place. My presentation took a five-point perspective on privacy that includes what comes before and after.
+
+The five points:
+
+1. Duty of Care - the responsibility that everyone in sports has to take care of everyone else
+
+2. Data Exhaust - the athlete-specific trail of data, evidence, and information that comes with sport participation
+
+3. Privacy - privacy is an expectation, and it is often an agreement with consent, and recently it has become technological interaction with data
+
+4. Responsible Data Sharing - it is possible (sometimes it is easy) to determine personal information by combining sources of de-identified data
+
+5. Translational Research - the process of converting basic scientific discoveries into practical, real-world applications
+
+The deck is online: [https://presentations.bradstenger.com/SportsEngineering.html](https://presentations.bradstenger.com/SportsEngineering.html).
+
+
+### News
+
+[Are injuries on the rise? What the league is monitoring to start 2026-27](https://www.nba.com/news/how-nba-monitoring-injuries-2026-27) in *NBA.com* by Jeff Zillgitt on November 24, 2026
+
+[Wysh List: On Matvei Michkov and 'bad NHL teammates'](https://www.espn.com/nhl/story/_/id/50669146/nhl-2026-27-wysh-list-matvei-michkov-flyers-chaos-turmoil-trade) in *ESPN.com* by Greg Wyshynski on December 3, 2026
+
+[Storied soccer players create new group seeking seats and votes at FIFA’s top table](https://apnews.com/article/players-council-fifa-flamini-lineker-drogba-c61b9c93a86fd9a220c57ecee7dd0f59) in *Associated Press* by Graham Dunbar on December 3, 2026
+
+[The Philadelphia Union academy keeps churning out USMNT players. What’s their secret?](https://bsky.app/profile/henrybushnell.bsky.social/post/3n3p5crl7qc2w) in *Bluesky*, *The Athletic* by Henry Bushnell on December 2, 2026 
+
+[How Brighton's Pascal Gross rose to become Premier League's best player this season](https://www.espn.com/soccer/story/_/id/50664059/pascal-gross-brighton-premier-league-dortmund-fpl)
+
+[The Long Game, Presented by CVS](https://www.youtube.com/playlist?list=PLP7wC0bZXU24) in *YouTube*, *The Women's Game* by Sam Mewis on November 17, 2026
+
+[Is Double Threshold the Future?](https://www.youtube.com/watch?v=ph9AN0XWICM) in *YouTube*,*The Marathon Project* by Ben Rosario & David and Megan Roche on December 3, 2026
+
+[Why a team of champions and MVPs defers to Tyrese Maxey](https://www.espn.com/nba/story/_/id/50666436/philadelphia-76ers-team-mvp-tyrese-maxey) in *ESPN.com* by Kris Rhim on December 4, 2026
+
+[The economics of cheating is worth studying](https://timharford.com/2026/12/the-economics-of-cheating-is-worth-studying)/ in *TimHarford.com*, *The Financial Times* by Tim Harford on December 3, 2026
+
+[We will need to reconstruct the nature of science for our new AI era. Much of its institutional and intellectual structure was built around the strengths & limitations of human intelligence. What would we build if we were starting from scratch in a world with both human & artificial intelligence?](https://bsky.app/profile/emollick.bsky.social/post/3n42dqkrltc2d) in *Bluesky* by Ethan Mollick on December 6, 2026
+
+[Why MLB owners are willing to risk a lost season to get a salary cap](https://theconversation.com/why-mlb-owners-are-willing-to-risk-a-lost-season-to-get-a-salary-cap-298056) in *The Conversation* by Mitchell Nathanson on December 2, 2026
+
+[Modeling Marathon Performance on the Basis of Course and Weather: Evidence from the World Marathon Majors](https://journals.physiology.org/doi/abs/10.1152/japplphysiol.90261.2026) in *Journal of Applied Physiology* by Benedikt Meixner and Billy Sperlich on December 5, 2026
+
+[Rethinking Little League Elbow: Are Radiographs Missing the Real Injury?](https://journals.sagepub.com/doi/10.1177/23259671261489974) in *Orthopaedic Journal of Sports Medicine* by Katherine Lampe et al. on November 23, 2026
+
+[A league out of form](https://jonawils.substack.com/p/a-league-out-of-form) in Substack, *Wilson's World (of football)* newsletter by Jonathan Wilson on December 4, 2026
+
+[Physical metrics are now included in the Statsbomb platform. @rbyryo.bsky.social uses them alongside Phases of Play to surface J.League players capable of translating their talents to the Bundesliga.](https://bsky.app/profile/statsbomb.com/post/3n3rwix74qm2e) in *Bluesky* by Hudl Statsbomb on December 3, 2026
+
+[Endurance Athletes and the Myth of the Invincible Heart](https://longreads.com/2026/12/03/endurance-athletes-cardiac-outside/) in *Longreads.com*, *Outside* by Devin Kelly on November 24, 2026
+
+[How causal perspectives can inform neuroscience data analysis](https://www.nature.com/articles/s41593-026-02495-7) in *Nature Neuroscience* by Eric Bridgeford et al. on December 1, 2026
+
+[AI dials up surveillance to 11. It has never been easier to take a small trace of personal data and reconstruct a whole identity. We urge law enforcement not to buy AI profiling tools, and for vendors not to build them.](https://bsky.app/profile/sauvik.me/post/3n3rot6co5s2d) in *Bluesky* by Sauvik Das on December 3, 2026
+
+[Wolves Bet on LaMelo Ball’s Ankles, Their Sports Science Staff is Why](https://hittingthehardwood.com/wolves-bet-on-lamelo-balls-ankles-their-sports-science-staff-is-why/) in *HittingTheHardwoods.com* by Lucas Seehafer on December 2, 2026
+
+[Your brain keeps time not with one internal clock, but with the collective activity of thousands of neurons](https://theconversation.com/your-brain-keeps-time-not-with-one-internal-clock-but-with-the-collective-activity-of-thousands-of-neurons-295812) in *The Conversation* by Farzaneh Najafi on December 3, 2026
+
+[Is legal online sports betting tied to rising anxiety and depression treatment? New study finds a distinct pattern](https://www.psypost.org/is-legal-online-sports-betting-tied-to-rising-anxiety-and-depression-treatment-new-study-finds-a-distinct-pattern/) in *PsyPost* by Eric W. Dolan on December 3, 2026
+
+[Why Football Needs Protected Recovery](https://www.fifpro.org/en/articles/2026/12/why-football-needs-protected-recovery) in *FIFPRO Player IQ Foresight* by Zafar Iqbal on December 2, 2026
+
+[New FIFPRO report shows how football is breaking its own workers](https://www.fifpro.org/en/articles/2026/12/new-fifpro-report-shows-how-football-is-breaking-its-own-workers) in *FIFPRO News*  on December 2, 2026
+
+[Why Six-Man Rotations Are Becoming MLB's New Normal, Starting With the Brewers](https://sports.yahoo.com/mlb/articles/why-six-man-rotations-becoming-070133648.html) in Yahoo, *Milwaukee Brewers on SI* by Alyssa Polczynski on December 3, 2026
+
+[Epidemiology of Injuries Among Girls’ High School Softball: 2014–2015 Through 2018–2019](https://nata.kglmeridian.com/view/journals/attr/61/11/article-p773.xml) in *Journal of Athletic Training* by Chelsea Martin et al. on November 30, 2026
+
+[Return to sport after anterior cruciate ligament reconstruction: Physical capacity, psychological readiness and sport exposure](https://esskajournals.onlinelibrary.wiley.com/doi/10.1002/jeo2.71009) in *Journal of Experimental Orthopaedics* by Robert Prill et al. on December 2, 2026
+
+[Monitoring musculoskeletal health in baseball pitchers: Injury epidemiology, functional outcomes, and screening protocol implementation during a summer league season](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0362094) in *PLOS One* by Chelsea Martin et al. on December 3, 2026
+
+[A student-developed app matches dining hall menus with nutritional goals](https://www.brandeis.edu/stories/2026/november/bento-dining.html) in Brandeis University, *Brandeis Stories* by Luke Niwa on December 1, 2026
+
+[Wearable Device For Tracking Nutrition Wins NJIT Student Pitch Contest](https://news.njit.edu/wearable-device-tracking-nutrition-wins-njit-student-pitch-contest) in New Jersey Institute of Technology, *NJIT News* by Mindy Weisberger on December 1, 2026
+
+[What do we know about high-performing female athletes?](https://blogs.bmj.com/bjsm/2026/11/30/what-do-we-know-about-high-performing-female-athletes/) in *British Journal of Sports Medicine Blog* by bjsm on November 30, 2026
