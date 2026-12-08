@@ -20,6 +20,7 @@ Lucky for me and this analysis, a directionless number for instantaneous acceler
 
 I will try to show as much of the data in one place as I can and to do it in a way that helps facilitate useful comparisons. At the start, most insights suggest better visualization details that reduce confusion or questions about related data that fit in and can add something. Eventually the pictures will make sense as a story, and that story gets more interesting as things start making sense. I'll step through what I have worked up so far. 
 
+*Interactive visualization does not appear in the email version of the newsletter.* Apologies. I blame javascript. See it online at [https://newsletter.bradstenger.com/posts/ADCN_53/](https://newsletter.bradstenger.com/posts/ADCN_53/).
 
 :::: {.columns}
 ::: {.column width="25%"}
@@ -79,11 +80,11 @@ What does all of this mean? When you work back from a high NGS Athlete score to 
 
 At a certain base level, an athlete's biomechanics and their performance are tied. [Marcus Elliott](https://www.youtube.com/watch?v=nsrN8FqM5Jk), the esteemed sports scientist and researcher who founded P3, told me that he doesn't watch sports very often. His in-depth understanding of training and biomechanics meant that he could see competitive outcomes early in a match, just by watching athletes move. The 2027 Big Data Bowl, as described, is the same analysis over a longer time horizon. Getting a quality long-term understanding starts with observing the movement data that is in hand.    
 
-The Jupyter notebook with code for the exploratory visualization: [https://github.com/DrivingWheelProjects/newsletter/tree/main/notebooks/bdb](https://github.com/DrivingWheelProjects/newsletter/tree/main/notebooks/bdb).
+The Jupyter notebook with code for the exploratory visualization: [https://github.com/DrivingWheelProjects/newsletter/tree/main/notebooks/bdb](https://github.com/DrivingWheelProjects/newsletter/tree/main/notebooks/bdb). The interactive data visualization appears in the web-version of the newsletter, [https://newsletter.bradstenger.com/posts/ADCN_53/](https://newsletter.bradstenger.com/posts/ADCN_53/).
 
 ### Explaining Athletes' Data
 
-I was introduced to the Sports Engineering class when I was invited to guest lecture a class on data and privacy before Thanksgiving. Privacy is an important aspect of athletes' data but there are factors that lead up privacy implementation, and there are more factors that arise after privacy is in place. My presentation took a five-point perspective on privacy that includes what comes before and after.
+I was introduced to the Sports Engineering class when I was invited to guest lecture a class on data and privacy before Thanksgiving. Privacy is an important aspect of athletes' data but there are factors that lead up privacy implementation, and there are more factors that arise after privacy is in place. My presentation took a five-point perspective on privacy that includes what comes before and after privacy is in place.
 
 The five points:
 

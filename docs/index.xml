@@ -30,6 +30,7 @@
 <p><img src="https://newsletter.bradstenger.com/posts/ADCN_53/TendonStrain.png" class="img-fluid" width="640"></p>
 <p>Lucky for me and this analysis, a directionless number for instantaneous acceleration is included in the BDB combine traking data set. The difference from one frame to the next in the acceleration data field is <em>jerk</em>. I could go back to the position data to calculate jerk as a vector and give it X-Y directionality, but no (or not yet). Also, the acceleration number in the data set reflects the football player’s entire body in motion, which is a composite of all the accelerating limbs where each moves through X-Y space on its own time and velocity. (Velocity, from the same physics as jerk, is the rate of change of X-Y position. Acceleration is the rate of change of velocity.)</p>
 <p>I will try to show as much of the data in one place as I can and to do it in a way that helps facilitate useful comparisons. At the start, most insights suggest better visualization details that reduce confusion or questions about related data that fit in and can add something. Eventually the pictures will make sense as a story, and that story gets more interesting as things start making sense. I’ll step through what I have worked up so far.</p>
+<p><em>Interactive visualization does not appear in the email version of the newsletter.</em> Apologies. I blame javascript. See it online at <a href="https://newsletter.bradstenger.com/posts/ADCN_53/">https://newsletter.bradstenger.com/posts/ADCN_53/</a>.</p>
 <div class="columns">
 <div class="column" style="width:25%;">
 <p><img src="https://newsletter.bradstenger.com/posts/ADCN_53/DrillsLegend.png" height="240"></p>
@@ -38,10 +39,10 @@
 </div>
 </div>
 <div class="cell">
-<div class="sourceCode cell-code hidden" id="cb1" data-startfrom="36" data-source-offset="-0" style="background: #f1f3f5;"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 35;"><span id="cb1-36">imageList <span class="op" style="color: #5E5E5E;
+<div class="sourceCode cell-code hidden" id="cb1" data-startfrom="37" data-source-offset="-0" style="background: #f1f3f5;"><pre class="sourceCode js code-with-copy"><code class="sourceCode javascript" style="counter-reset: source-line 36;"><span id="cb1-37">imageList <span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">=</span> [</span>
-<span id="cb1-37">  { <span class="dt" style="color: #AD0000;
+<span id="cb1-38">  { <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">name</span><span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -58,7 +59,7 @@ background-color: null;
 font-style: inherit;">"CombineDE.png"</span> }<span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span></span>
-<span id="cb1-38">  { <span class="dt" style="color: #AD0000;
+<span id="cb1-39">  { <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">name</span><span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -75,7 +76,7 @@ background-color: null;
 font-style: inherit;">"CombineT.png"</span> }<span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span></span>
-<span id="cb1-39">  { <span class="dt" style="color: #AD0000;
+<span id="cb1-40">  { <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">name</span><span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -92,7 +93,7 @@ background-color: null;
 font-style: inherit;">"CombineG.png"</span> }<span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span></span>
-<span id="cb1-40">  { <span class="dt" style="color: #AD0000;
+<span id="cb1-41">  { <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">name</span><span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -109,7 +110,7 @@ background-color: null;
 font-style: inherit;">"CombineOLB.png"</span> }<span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span></span>
-<span id="cb1-41">  { <span class="dt" style="color: #AD0000;
+<span id="cb1-42">  { <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">name</span><span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -126,7 +127,7 @@ background-color: null;
 font-style: inherit;">"CombineWR.png"</span> }<span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span></span>
-<span id="cb1-42">  { <span class="dt" style="color: #AD0000;
+<span id="cb1-43">  { <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">name</span><span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -143,7 +144,7 @@ background-color: null;
 font-style: inherit;">"CombineTE.png"</span> }<span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span></span>
-<span id="cb1-43">  { <span class="dt" style="color: #AD0000;
+<span id="cb1-44">  { <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">name</span><span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -160,7 +161,7 @@ background-color: null;
 font-style: inherit;">"CombineCB.png"</span> }<span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span></span>
-<span id="cb1-44">  { <span class="dt" style="color: #AD0000;
+<span id="cb1-45">  { <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">name</span><span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -177,7 +178,7 @@ background-color: null;
 font-style: inherit;">"CombineSS.png"</span> }<span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span></span>
-<span id="cb1-45">  { <span class="dt" style="color: #AD0000;
+<span id="cb1-46">  { <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">name</span><span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -194,7 +195,7 @@ background-color: null;
 font-style: inherit;">"CombineFS.png"</span> }<span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span></span>
-<span id="cb1-46">  { <span class="dt" style="color: #AD0000;
+<span id="cb1-47">  { <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">name</span><span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -211,7 +212,7 @@ background-color: null;
 font-style: inherit;">"CombineNT.png"</span> }<span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span></span>
-<span id="cb1-47">  { <span class="dt" style="color: #AD0000;
+<span id="cb1-48">  { <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">name</span><span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -228,7 +229,7 @@ background-color: null;
 font-style: inherit;">"CombineC.png"</span> }<span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span></span>
-<span id="cb1-48">  { <span class="dt" style="color: #AD0000;
+<span id="cb1-49">  { <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">name</span><span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -243,9 +244,9 @@ background-color: null;
 font-style: inherit;">:</span> <span class="st" style="color: #20794D;
 background-color: null;
 font-style: inherit;">"CombineDT.png"</span> }</span>
-<span id="cb1-49">]</span>
-<span id="cb1-50"></span>
-<span id="cb1-51">viewof current <span class="op" style="color: #5E5E5E;
+<span id="cb1-50">]</span>
+<span id="cb1-51"></span>
+<span id="cb1-52">viewof current <span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">=</span> Inputs<span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -254,7 +255,7 @@ background-color: null;
 font-style: inherit;">select</span>(imageList<span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span> {</span>
-<span id="cb1-52">  <span class="dt" style="color: #AD0000;
+<span id="cb1-53">  <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">label</span><span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -263,7 +264,7 @@ background-color: null;
 font-style: inherit;">"Select Figure:"</span><span class="op" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">,</span></span>
-<span id="cb1-53">  <span class="dt" style="color: #AD0000;
+<span id="cb1-54">  <span class="dt" style="color: #AD0000;
 background-color: null;
 font-style: inherit;">format</span><span class="op" style="color: #5E5E5E;
 background-color: null;
@@ -275,17 +276,17 @@ background-color: null;
 font-style: inherit;">.</span><span class="at" style="color: #657422;
 background-color: null;
 font-style: inherit;">name</span></span>
-<span id="cb1-54">})</span>
-<span id="cb1-55"></span>
-<span id="cb1-56"><span class="fu" style="color: #4758AB;
+<span id="cb1-55">})</span>
+<span id="cb1-56"></span>
+<span id="cb1-57"><span class="fu" style="color: #4758AB;
 background-color: null;
 font-style: inherit;">html</span><span class="vs" style="color: #20794D;
 background-color: null;
 font-style: inherit;">`</span></span>
-<span id="cb1-57"><span class="vs" style="color: #20794D;
+<span id="cb1-58"><span class="vs" style="color: #20794D;
 background-color: null;
 font-style: inherit;">  &lt;figure&gt;</span></span>
-<span id="cb1-58"><span class="vs" style="color: #20794D;
+<span id="cb1-59"><span class="vs" style="color: #20794D;
 background-color: null;
 font-style: inherit;">    &lt;img src="</span><span class="sc" style="color: #5E5E5E;
 background-color: null;
@@ -308,7 +309,7 @@ background-color: null;
 font-style: inherit;">}</span><span class="vs" style="color: #20794D;
 background-color: null;
 font-style: inherit;">" style="max-width: 100%;" /&gt;</span></span>
-<span id="cb1-59"><span class="vs" style="color: #20794D;
+<span id="cb1-60"><span class="vs" style="color: #20794D;
 background-color: null;
 font-style: inherit;">    &lt;figcaption&gt;</span><span class="sc" style="color: #5E5E5E;
 background-color: null;
@@ -321,10 +322,10 @@ background-color: null;
 font-style: inherit;">}</span><span class="vs" style="color: #20794D;
 background-color: null;
 font-style: inherit;">&lt;/figcaption&gt;</span></span>
-<span id="cb1-60"><span class="vs" style="color: #20794D;
+<span id="cb1-61"><span class="vs" style="color: #20794D;
 background-color: null;
 font-style: inherit;">  &lt;/figure&gt;</span></span>
-<span id="cb1-61"><span class="vs" style="color: #20794D;
+<span id="cb1-62"><span class="vs" style="color: #20794D;
 background-color: null;
 font-style: inherit;">`</span></span></code></pre></div>
 <div class="cell-output cell-output-display">
@@ -358,11 +359,11 @@ font-style: inherit;">`</span></span></code></pre></div>
 <p>There is also a number following each player’s name at the bottom of the chart. These reflect the NFL draft position for a player. Players that were not selected but who have played in the NFL and are in the BDB data set. These undrafted players started out as unrestricted free agents, and I have assigned the value to zero (O). The draft pick number is a good barometer for players’ expected future impact.</p>
 <p>What does all of this mean? When you work back from a high NGS Athlete score to the jerk values shown below it, the two should make some sense together. Explosiveness, quickness, and agility should go hand in hand with higher jerk magnitudes and a high athleticism score. But the sub-elite athletes who are the best football players (Will Anderson, Puka Nakua) show a close to normal distribution with dramatic (but infrequent) spikes in jerk, like the explosiveness, quickness, and agility are more of a developed skill than a God-given attribute.</p>
 <p>At a certain base level, an athlete’s biomechanics and their performance are tied. <a href="https://www.youtube.com/watch?v=nsrN8FqM5Jk">Marcus Elliott</a>, the esteemed sports scientist and researcher who founded P3, told me that he doesn’t watch sports very often. His in-depth understanding of training and biomechanics meant that he could see competitive outcomes early in a match, just by watching athletes move. The 2027 Big Data Bowl, as described, is the same analysis over a longer time horizon. Getting a quality long-term understanding starts with observing the movement data that is in hand.</p>
-<p>The Jupyter notebook with code for the exploratory visualization: <a href="https://github.com/DrivingWheelProjects/newsletter/tree/main/notebooks/bdb">https://github.com/DrivingWheelProjects/newsletter/tree/main/notebooks/bdb</a>.</p>
+<p>The Jupyter notebook with code for the exploratory visualization: <a href="https://github.com/DrivingWheelProjects/newsletter/tree/main/notebooks/bdb">https://github.com/DrivingWheelProjects/newsletter/tree/main/notebooks/bdb</a>. The interactive data visualization appears in the web-version of the newsletter, <a href="https://newsletter.bradstenger.com/posts/ADCN_53/">https://newsletter.bradstenger.com/posts/ADCN_53/</a>.</p>
 </section>
 <section id="explaining-athletes-data" class="level3">
 <h3 class="anchored" data-anchor-id="explaining-athletes-data">Explaining Athletes’ Data</h3>
-<p>I was introduced to the Sports Engineering class when I was invited to guest lecture a class on data and privacy before Thanksgiving. Privacy is an important aspect of athletes’ data but there are factors that lead up privacy implementation, and there are more factors that arise after privacy is in place. My presentation took a five-point perspective on privacy that includes what comes before and after.</p>
+<p>I was introduced to the Sports Engineering class when I was invited to guest lecture a class on data and privacy before Thanksgiving. Privacy is an important aspect of athletes’ data but there are factors that lead up privacy implementation, and there are more factors that arise after privacy is in place. My presentation took a five-point perspective on privacy that includes what comes before and after privacy is in place.</p>
 <p>The five points:</p>
 <ol type="1">
 <li><p>Duty of Care - the responsibility that everyone in sports has to take care of everyone else</p></li>
