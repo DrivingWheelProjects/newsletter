@@ -88,11 +88,11 @@ I was introduced to the Sports Engineering class when I was invited to guest lec
 
 The five points:
 
- 1. Duty of Care - the responsibility that everyone in sports has to take care of everyone else
- 2. Data Exhaust - the athlete-specific trail of data, evidence, and information that comes with sport participation
- 3. Privacy - privacy is an expectation, and it is often an agreement with consent, and recently it has become technological interaction with data
- 4. Responsible Data Sharing - it is possible (sometimes it is easy) to determine personal information by combining sources of de-identified data
- 5. Translational Research - the process of converting basic scientific discoveries into practical, real-world applications
+ (1) **Duty of Care** - the responsibility that everyone in sports has to take care of everyone else
+ (2) **Data Exhaust** - the athlete-specific trail of data, evidence, and information that comes with sport participation
+ (3) **Privacy** - privacy is an expectation, and it is often an agreement with consent, and recently it has become technological interaction with data
+ (4) **Responsible Data Sharing** - it is possible (sometimes it is easy) to determine personal information by combining sources of de-identified data
+ (5) **Translational Research** - the process of converting basic scientific discoveries into practical, real-world applications
 
 The deck is online: [https://presentations.bradstenger.com/SportsEngineering.html](https://presentations.bradstenger.com/SportsEngineering.html).
 
