@@ -10,6 +10,8 @@ The Athletes Data Community Newsletter (ADCN) is a weekly update on advances in 
 
 Coaches and athletes live in completely different worlds. Tom Allen, speaking to the audience at the [Hudl Performance Insights 2026](https://www.hudl.com/en_gb/performanceinsights2026) conference, revealed what soccer coaches understand when it comes to their players' running. It comes down to four bullet points: three judgements and one justification.
 
+![](TomAllenRunning.png)
+
 **Running as tactical behavior**—when, where, and how fast to run shows that players understand and can fulfill their tactical roles
 
 **Trust and team standards**—running clearly demonstrates team-first players
@@ -17,8 +19,6 @@ Coaches and athletes live in completely different worlds. Tom Allen, speaking to
 **Building the physical profile**—the act of running is the clearest example of fit into the team's game model 
 
 **Making running data meaningful**—and the three meaningful judgements for coaches are listed
-
-![](TomAllenRunning.png)
 
 The lens that Allen uses to describe soccer players' running generalizes to the relationship all head coaches have to their players' effort. More effort and more running are undeniably better. Data has a small role to play, if any role at all.
 
