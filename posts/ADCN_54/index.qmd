@@ -1,0 +1,114 @@
+---
+title: "ADCN: Jerk Analysis, Athletes' Data Explained, News"
+author: "Brad Stenger"
+date: "2026-12-13"
+embed-resources: false
+---
+The Athletes Data Community Newsletter (ADCN) is a weekly update on advances in sports-related data collection, management, and reporting. Brad Stenger produces the ADCN. He is a PhD student at the University of Vermont and researches athletes’ data sharing and privacy.
+
+### Head Coaches Don't Want Research
+
+Coaches and athletes live in completely different worlds. Tom Allen, speaking to the audience at the [Hudl Performance Insights 2026](https://www.hudl.com/en_gb/performanceinsights2026) conference, revealed what soccer coaches understand when it comes to their players' running. It comes down to four bullet points: three judgements and one justification.
+
+**Running as tactical behavior—when, where, and how fast to run shows that players understand and can fulfill their tactical roles
+
+**Trust and team standards—running clearly demonstrates team-first players
+
+**Building the physical profile—the act of running is the clearest example of fit into the team's game model 
+
+**Making running data meaningful—and the three meaningful judgements for coaches are listed
+
+![](TomAllenRunning.png)
+
+The lens that Allen uses to describe soccer players' running generalizes to the relationship all head coaches have to their players' effort. More effort and more running are undeniably better. Data has a small role to play, if any role at all.
+
+Athletes are a race car. Performance coaches get the car ready so that the head coach can drive it. That analogy comes from Billy Eppler, an MLB front office consultant, responding to a question by a University of Kansas athlete performance researcher at the [2026 Wu Tsai Human Performance Alliance Research Symposium](https://humanperformancealliance.org/symposium2026/highlights/), held in November at Stanford. His job, he said, was to come down to tell the coach to give his race car a day off every once in a while.
+
+The head coach's involvement with athletes' data and research is, by all indications, negligible. The job of incorporating research into college sports falls to performance and clinical staff who also regularly carry out field-based research with athletes and teams, said Ben McKay, University of Oregon Director of Sports Science, during the Wu Tsai session that looked at College Sports and Olympic Development.
+
+Research success is not assured. According to McKay, success is a function of the relationships that researchers can foster with coaches and athletes. It's on the practitioner/scientist to get the requisite buy-in needed for the data collection to complete a study. 
+
+McKay was also asked about the information diet for him and Oregon head coaches. He said that he is buried in notifications, texts, and email. Coaches, he said, see lots of social media. Peer networks, moreso than research collaborators, are primary sources.
+
+Another speaker on the Wu Tsai College panel, Larissa Fontaine, oversees athletes' well-being as a Stanford assistant athletic director. She described athlete participation in the growing number of sports-related course offerings, "Athletes are bringing their insights, their experiences into the classroom, into the lab." These athletes help themselves, they help their non-athlete peers, and very likely, they help teammates with what they get to know. 
+
+Athletes' learning and research opportunities are characteristic of a quality college experience. By adding these sports and research paths to curricula, universities move toward their traditional role and away from the professionalized sport that comes with NIL and legal rule changes to student participation in college sports.
+
+John Tanner, Stanford water polo coach, and another participant with McKay and Fontaine said that he thinks that coaches can, and do, learn from the players on their team. But Tanner also admitted, when asked a follow-up, that his learning is ideosyncratic and more likely to occur after a major setback.
+
+If Tanner is typical among high-level coaches, he is mostly set in his ways, probably judging effort and generating expectations in a manner similar to soccer coaches. But once in a while an athlete makes him think. Maybe he learns something, or he tries something he otherwise wouldn't.
+
+I think that it's the athlete, not the researcher or any team research coach collaborator, that reaches a head coach and can affect translational research.
+
+The last person on the Wu Tsai college panel discussion was Heather Vincent from USOPC, where she is Sports Medicine Research Director. USOPC research is both athlete-centered and athlete-friendly. "We have a customer, and that customer is Team USA, and we have to do what's best for those athletes." Sometimes that means turning down opportunities for significant research if it cannot accommodate athletes' schedules.
+
+Athlete-first research at USOPC invites athletes to participate in the work, "Everybody's included as part of it," Vincent said. "We've had athletes be authors as part of papers and develop new techniques with us."
+
+College sports in the US appear headed for a crossroads, and it could influence athlete research. Nick Saban would prefer to see college sports' football calendar changed in order to sync with bowl games, coach hires, and transfer athletes, instead of syncing with the traditional university academic calendar. The current situation leaves universities little time to hire a new coach if they need one, just a few weeks from the end of the season to the start of the new year. "[Academics is the problem](https://www.reddit.com/r/CFB/comments/1yjkq1f/nick_saban_says_academics_has_to_be_changed_to/)," Saban said *out loud*. 
+
+Dan Hurley, UConn basketball coach, worries that player development can [get lost in the transactional nature of today's college sports](https://www.newsbreak.com/college-sports-network-302312545/5066410378075-the-whole-art-of-being-a-college-coach-has-cheapened-dan-hurley-delivers-scathing-verdict-on-coaching-amid-nil-and-transfer-portal-chaos), and it might not be in the best long-term interests of the game. Coaches who build rosters without goals for athlete development exist outside their university's educational function. Go there, and [athletes should be able to major in their sport](https://www.nytimes.com/2025/01/25/business/college-sports-academic-major.html).
+
+I have not met a head coach who is anti-research. Research, to them, is something that they'd rather not have on their plate. Sometimes that opinion extends to the person delegated to manage research relationships, but sometimes there is engagement. Wu Tsai researchers presented high-throughput (a few minutes per athlete) phone-camera injury risk diagnostic systems. The hamstring tests were undertaken with the Stanford men's football team(https://www.youtube.com/watch?v=lmEH7wlAy9w&t=11s). The ACL tests had buy-in from the Stanford women's basketball team(https://www.youtube.com/watch?v=vzEhGnsD81A). Work on athletes' tissue-specific workload wearable biomarker sensors at the University of California-San Diego is a collaboration with the school's baseball team(https://www.youtube.com/watch?v=ttFGwChTWRo&t=2s&pp=0gcJCeAIAYcqIYzv). 
+
+Work on soccer cleats at University of Oregon collected its data in a lab, not in the field, and did not have team-wide participation. Their work on cleats (https://www.youtube.com/watch?v=N51PfCeRh98&t=193s) is a partnership with Puma, a shoe company that plans to have women-specific cleats on the market before the 2027 World Cup. Camera-based balance tests(https://www.youtube.com/watch?v=stw_nH-UoZg) that recognize impairment as well as high performance are a Stanford project, similar to the other phone camera athlete diagnostics. This system was tested off-campus in recreational and older adults, not exclusively in the college athlete population. The University of Kansas has skill development projects with Serbian men's basketball teams(https://www.youtube.com/watch?v=DTqbTYCVsEo&pp=0gcJCeAIAYcqIYzv). An Australian university sleep, travel, and athletic performance study collaborated with the WNBA(https://www.youtube.com/watch?v=xsRYuxJEesk).
+
+Translational research in sports has multiple paths. Those paths rarely, if ever, go through head coaches. Team participation in research can be coordinated with an assistant or a performance coach. Teams that have dual-role performance + research staff see a gain in research efficiency. The larger opportunity takes advantage of individual college athletes' personal interest in learning, research, and self-development. USOPC shows that athlete-first research can work. And as individual athlete participation grows, their influence on head coaches will, I think, bring them into the fold and make college athletes research more collegiate and more collegial.
+
+### No Protect College Sports Act
+
+The Protect College Sports Act [never made it](https://www.pbs.org/newshour/politics/house-blocks-trump-backed-legislation-aiming-to-overhaul-college-sports) to the floor for a vote by the U.S. House of Representatives. The House could have adopted new compromise amendments to the bill that would have increased the time pressure because those amendments require Senate review, and the Senate closes business on Friday, December 18. Instead, the House voted 205-220 to suspend the legislation and not take a final vote. [Chances are slim](https://sports.yahoo.com/college-football/breaking-news/article/after-protect-college-sports-act-bill-suffers-major-blow-lawmakers-strategizing-on-new-approach-220041223.html) that supporters can resuscitate college sports legislation before the newly-elected Congress begins in January. 
+
+[Indicators going into the vote](https://www.usatoday.com/story/sports/college/2026/12/09/protect-college-sports-act-house-rules-committee-vote/93160578007/) suggested dissatisfied Republicans would not join in their party majority. Bipartisan support was a highlight of the bill's success in the Senate. Reasons for House member dissatisfaction broke in a few directions: unwarranted antitrust exceptions, limitations on schools' conference membership, no limitations on coaches' pay or job mobility, and the overall lack of athletes' individual rights. 
+
+NGSC Sports has a [good rundown](https://ngscsports.com/house-blocks-protect-college-sports-act/) of the current state of college sports business now that Protect College Sports Act will not come to be in its Senate-approved form.
+
+Brandon Marcello from CBS Sports [expects](https://www.cbssports.com/college-football/news/power-conferences-protect-college-sports-act-risk) conferences to start putting their own rules in place. Since conferences compete against each other for athletes and television rights (unlike the NCAA), they do not risk violating antitrust regulations. Michael McCann from Sportico [warns](https://www.sportico.com/law/analysis/2026/pcsa-rejected-where-does-college-sports-go-from-here-1234960583/) that Power Four schools risk legal problems if they coordinate or act in unison. 
+
+
+### News
+
+[With Clase-Ortiz verdict decided, the next gambling scandal in MLB could be much, much worse](https://sports.yahoo.com/mlb/article/with-clase-ortiz-verdict-decided-the-next-gambling-scandal-in-mlb-could-be-much-much-worse-204614809.html) in *Yahoo Sports* by Jake Mintz on December 8, 2026
+
+[How do muscle cells regenerate? A biologist explains how making stem cells from scratch can help patients heal from muscle injury and disease](https://theconversation.com/how-do-muscle-cells-regenerate-a-biologist-explains-how-making-stem-cells-from-scratch-can-help-patients-heal-from-muscle-injury-and-disease-292936) in *The Conversation* by April Pyle and Dieu-Huong Hoang on December 7, 2026
+
+[Performance is an observation, not an explanation: Ability grouping in children’s football](https://footblogball.wordpress.com/2026/12/10/performance-is-an-observation-not-an-explanation-ability-grouping-in-childrens-football/) in *Footblogball* blog by Mark O'Sullivan on December 10, 2026
+
+[Inside the Game: How UVA Students Are Putting Sports Data Science into Practice](https://datascience.virginia.edu/news/inside-game-how-uva-students-are-putting-sports-data-science-practice) in *UVA Data Science, Admissions Blog* by Claire Jones on December 2, 2026
+
+[Boston's best athlete? Carles Gil has Revolution in historic MLS Cup quest](https://www.usatoday.com/story/sports/soccer/mls/2026/12/12/carles-gil-mls-cup-playoffs-new-england-revolution/93200177007/) in *USA Today Sports* by Jon Arnold on December 12, 2026
+
+[Navigating NIL terrain: A look at what ASU athletes must weigh before signing local deals](https://cronkitenews.azpbs.org/2026/12/11/asu-athletes-grant-house-kate-fitzgerald-nil/) in *Cronkite News* by Caleb Craig on December 11, 2026
+
+[Your Relentless Self-Critical Voice](https://www.psychologytoday.com/us/blog/anxiety-another-name-for-pain/202612/your-relentless-self-critical-voice) in *Psychology Today* by David Hanscom on December 10, 2026
+
+[Two relegations and 20 managers later, is Spain's sleeping giant waking up? Loved doing this piece on Real Zaragoza](https://bsky.app/profile/nickpwright.bsky.social/post/3n4cybco4ds2l) in *Bluesky* by Nick Wright on December 10, 2026
+
+[New details emerge about how UCLA and UC Berkeley pay their athletes after CalMatters lawsuit](https://calmatters.org/education/higher-education/2026/12/uc-student-athletes/) in *CalMatters* by Adam Echelman on December 10, 2026
+
+[Nothing plans to be more than a challenger in AI wearables, says Carl Pei](https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/) in *TechCrunch* by Ivan Mehta on December 9, 2026
+
+[College athletes might be employees under federal law, but whether they can sue for unpaid wages could depend on whether they attend a public or private university.](http://bsky.app/profile/mccannsportslaw.bsky.social/post/3n4bf6g4wkk2r) in *Bluesky*, *Sportico* by Michael McCann on December 9, 2026
+
+[Do Faster Runners Really Induce More Off-Target Throws?](https://bsky.app/profile/fangraphs.com/post/3n4ajlmvqsq2h) in *Bluesky*, *FanGraphs* by Davy Andrews on December 9, 2026
+
+[Blinding lights and ultrasound baths: Can these body-scan startups map the future of health?](https://www.fastcompany.com/91632398/health-scan-startups-neko-midjourney) in *Fast Company Magazine* by Adam Bluestein on December 9, 2026
+
+[Longitudinal Diffusion MRI Reveals Microstructural Alterations After Sports-Related Head Acceleration and mTBI: Associations With Symptoms and Kinematic Exposure](https://onlinelibrary.wiley.com/doi/10.1002/brb3.71937) in *Brain and Behavior* journal by Christian John Saludar et al. on December 9, 2026
+
+[Spinal kinematics in elite track sprint cyclists: agreement between inertial measurement unit and marker-based measures and the association with cycle-specific benchmark tests](https://www.tandfonline.com/doi/full/10.1080/14763141.2026.2771382) in *Sports Biomechanics* journal by Rone Thompson et al. on December 8, 2026
+
+[I study wearables – here are the health metrics I track and the ones I treat cautiously](https://theconversation.com/i-study-wearables-here-are-the-health-metrics-i-track-and-the-ones-i-treat-cautiously-297133) in *The Conversation* by Matthew Buman on December 3, 2026
+
+[How can AI safely and effectively access our data?](https://ls.berkeley.edu/news/how-can-ai-safely-and-effectively-access-our-data) in *UC Berkeley Letters & Science* by Esme Hyatt on December 8, 2026
+
+[A new paper I'm excited about: We predict that as AI markets become more competitive, purely economic forces should drive models to become more similar to one another, without needing to assume any commonality in training data or model architecture.](https://bsky.app/profile/aaroth.bsky.social/post/3n462j3qtz227) in *Bluesky* by Aaron Roth on December 8, 2026
+
+[The Case for the Wearable](https://www.physiologicallyspeaking.com/p/the-case-for-the-wearable) in *Physiologically Speaking* newsletter by Brady Holmer on December 8, 2026
+
+[Pitchers no longer have to build their arms in the dark](https://drivelinebaseball.com/blogs/blog/pitchers-no-longer-have-to-build-their-arms-in-the-dark) in *Driveline Baseball Blog* by Travis Sawchik on December 7, 2026
+
+[This Spurs kid is really good and really creative. Hopefully he won’t be ruined by the league and by systems football. Or as we now call it “grealished”](https://bsky.app/profile/barneyronay.bsky.social/post/3n436m6gsj22a) in *Bluesky*, *The Guardian* by Barney Ronay on December 7, 2026
+
+[Why MLB owners are willing to risk a lost season to get a salary cap](https://theconversation.com/why-mlb-owners-are-willing-to-risk-a-lost-season-to-get-a-salary-cap-298056) in *The Conversation* by Mitchell Nathanson on December 2, 2026
+
+[Rethinking Little League Elbow: Are Radiographs Missing the Real Injury?](https://journals.sagepub.com/doi/10.1177/23259671261489974) in *Orthopaedic Journal of Sports Medicine* by Katherine Lampe et al. on November 23, 2026
